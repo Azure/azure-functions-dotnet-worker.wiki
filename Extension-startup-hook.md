@@ -1,8 +1,6 @@
-### Extension startup hook
-
 The dotnet-isolated worker programming model supports the ability for worker extensions to participate in the startup routine of the function application, thus enabling extension authors to register additional services relevant to the extension.
 
-#### Follow the below steps to participate in the startup process
+**Follow the below steps to participate in the startup process**
 
 1. Add a reference to the latest version of [Microsoft.Azure.Functions.Worker.Core](https://www.nuget.org/packages/Microsoft.Azure.Functions.Worker.Core/) package in your extension project.
 2. Create a class which derives from `WorkerExtensionStartup`. Override the `Configure` method. An instance of `IFunctionsWorkerApplicationBuilder` will be passed into the `Configure` method, which can be used to configure the function worker application builder options.
